@@ -2,7 +2,7 @@ const http = require('http');
 
 const PORT = 3000;
 const GROUP = '478';
-const VARIANT = '16-20';
+const VARIANT = '5';
 const MAX_BODY = 1024 * 1024; // 1 МБ
 
 // Текущее время для логов
@@ -87,7 +87,7 @@ function handleAbout(req, res) {
 <body>
 <h1>О студенте</h1>
 <p>Группа: ${GROUP}</p>
-<p>Студент: Юреня Даниил</p>
+<p>Студент: дворник никита с.</p>
 </body></html>`);
 }
 
