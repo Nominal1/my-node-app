@@ -1,7 +1,7 @@
 const fs = require('fs').promises;
 const path = require('path');
 
-const VARIANT = 1;
+const VARIANT = 5;
 const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10 МБ - файлы больше игнорируются
 const REPORT_FILE = path.join(__dirname, `report_${VARIANT}.json`);
 
