@@ -3,7 +3,7 @@ const fsp = require('fs').promises;
 const path = require('path');
 const readline = require('readline'); // построчное чтение из потока
 
-const VARIANT = 1;
+const VARIANT = 5;
 const LINES_COUNT = 100000;
 const INPUT_FILE = path.join(__dirname, `data_${VARIANT}.txt`);
 const OUTPUT_FILE = path.join(__dirname, `processed_${VARIANT}.txt`);
