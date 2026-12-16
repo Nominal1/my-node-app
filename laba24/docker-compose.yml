@@ -1,0 +1,13 @@
+services:
+  mongo:
+    image: mongo:7
+  app:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      JWT_SECRET: change_me_access
+      JWT_REFRESH_SECRET: change_me_refresh
+      ADMIN_EMAIL: admin@example.com
+      CORS_ORIGINS: http://localhost:3000
+    depends_on: [mongo]
